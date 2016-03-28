@@ -1,0 +1,113 @@
+# Creating Sprites
+
+Before sprites can be created, a layer must be retrieved with the `GetLayer(name)` method. Layers are used to organize sprites of an effect, making groups of sprites reorderable in the editor.
+
+Sprites can be created from that layer with the following method:
+
+    CreateSprite(path, Layer, Origin, InitialPosition);
+
+Example:
+
+    var layer = GetLayer("Main");
+    var sprite = layer.CreateSprite("bg.jpg");
+
+# Modifying Sprites
+
+## Movement
+
+Change the position of a sprite over time.
+Commands similar to MoveX are available for MoveY.
+
+    Move(easing, startTime, endTime, startPosition, endPosition)
+    Move(easing, startTime, endTime, startX, startY, endX, endY) 
+    Move(startTime, endTime, startPosition, endPosition)
+    Move(startTime, endTime, startX, startY, endX, endY) 
+    Move(time, position)
+    Move(time, x, y)
+
+    MoveX(easing, startTime, endTime, startX, endX)
+    MoveX(startTime, endTime, startX, endX)
+    MoveX(time, x)
+
+## Scaling
+
+Change the size of a sprite over time. 1 is the normal size, 0.5 is half the size and 2 is twice the normal size.
+
+    Scale(easing, startTime, endTime, startScale, endScale)
+    Scale(startTime, endTime, startScale, endScale)
+    Scale(time, scale)
+
+    ScaleVec(easing, startTime, endTime, startScale, endScale)
+    ScaleVec(easing, startTime, endTime, startX, startY, endX, endY)
+    ScaleVec(startTime, endTime, startScale, endScale)
+    ScaleVec(startTime, endTime, startX, startY, endX, endY)
+    ScaleVec(time, scale)
+    ScaleVec(time, x, y)
+
+## Rotation
+
+Turn a sprite over time. Angles are in radians.
+
+    Rotate(easing, startTime, endTime, startRotation, endRotation)
+    Rotate(startTime, endTime, startRotation, endRotation)
+    Rotate(time, rotation)
+
+## Opacity
+
+Change the opacity of a sprite over time. 1 is fully visible and 0 is not visible.
+
+    Fade(easing, startTime, endTime, startOpacity, endOpacity)
+    Fade(startTime, endTime, startOpacity, endOpacity)
+    Fade(time, opacity)
+
+## Color
+
+**RGB coloring**:
+
+    Color(easing, startTime, endTime, startColor, endColor)
+    Color(easing, startTime, endTime, startRed, startGreen, startBlue, endRed, endGreen, endBlue)
+    Color(startTime, endTime, startColor, endColor)
+    Color(startTime, endTime, startRed, startGreen, startBlue, endRed, endGreen, endBlue)
+    Color(time, color)
+    Color(time, red, green, blue)
+
+**HSB coloring**: hue is an angle from 0 to 360°, saturation from 0.0 to 1.0 and brightness from 0.0 to 1.0.
+
+    ColorHsb(easing, startTime, endTime, startHue, startSaturation, startBrightness, endHue, endSaturation, endBrightness)
+    ColorHsb(startTime, endTime, startHue, startSaturation, startBrightness, endHue, endSaturation, endBrightness)
+    ColorHsb(time, hue, saturation, brightness)
+
+## Parameters
+
+Flip a sprite horizontally/vertically or activates additive mode.
+
+    FlipH(startTime, endTime)
+    FlipV(startTime, endTime)
+    Additive(startTime, endTime)
+
+## Loops
+
+Repeat commands `loopCount` times until `EndGroup()` is called.
+Command times inside the loop are relative to the `startTime` of the loop.
+
+    LoopCommand StartLoopGroup(startTime, loopCount)
+
+## Triggers
+
+Commands declared until `EndGroup()` is called will be active on the sprite when the `triggerName` event happens.
+Command times inside the loop are relative to the time at which the trigger is triggered.
+
+    TriggerCommand StartTriggerGroup(triggerName, startTime, endTime, group)
+
+# Querying Sprite State
+
+The following methods can be used to retrieve the state of a sprite at a specific time. These do not take into account unfinished loops (for which `EndGroup()` hasn't been called yet) or triggers.
+
+    PositionAt(time)
+    ScaleAt(time)
+    RotationAt(time)
+    OpacityAt(time)
+    ColorAt(time)
+    AdditiveAt(time)
+    FlipHAt(time)
+    FlipVAt(time)
