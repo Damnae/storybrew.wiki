@@ -4,7 +4,7 @@ Before sprites can be created, a layer must be retrieved with the `GetLayer(name
 
 Sprites can be created from that layer with the following method:
 
-    CreateSprite(path, Layer, Origin, InitialPosition);
+    CreateSprite(path, layer, origin, initialPosition);
 
 Example:
 
