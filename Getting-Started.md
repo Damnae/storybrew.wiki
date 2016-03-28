@@ -8,6 +8,7 @@
 6. Pick a name for the script, then click Ok. The script will open in Visual Studio Code where you can edit it.
 7. The first time you open a script in Visual Studio Code, it will ask you to install the C# extension. Do it and restart. Your code should now be syntax colored (= not completely white).
 8. Here's a sample script, copy it inside the `Generate` method (make sure the path to the background image is correct).
+
     ```
     var layer = GetLayer("Main");
     var bg = layer.CreateSprite("bg.jpg", OsbLayer.Background, OsbOrigin.Centre);
