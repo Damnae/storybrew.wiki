@@ -6,10 +6,8 @@
 4. Specify the mapset folder and optionally a path to save the project file (by default it will be saved inside the mapset folder).
 5. Storyboards are made of multiple effects; to create a new effect, click on the `Effects` tab on the bottom right, then `New script`.
 6. Pick a name for the script, then click Ok. The script will open in Visual Studio Code where you can edit it.
-    
-    The first time you open a script in Visual Studio Code, it will ask you to install the C# extension. Do it and restart. Your code should now be syntax colored (= not completely white).
-
-    Here's a sample script, copy it inside the `Generate` method (make sure the path to the background image is correct).
+7. The first time you open a script in Visual Studio Code, it will ask you to install the C# extension. Do it and restart. Your code should now be syntax colored (= not completely white).
+8. Here's a sample script, copy it inside the `Generate` method (make sure the path to the background image is correct).
     ```
     var layer = GetLayer("Main");
     var bg = layer.CreateSprite("bg.jpg", OsbLayer.Background, OsbOrigin.Centre);
@@ -17,6 +15,6 @@
     bg.Fade(0, 2000, 0, 1);
     bg.Fade(8000, 10000, 1, 0);
     ```
-7. The result will be visible in the editor as soon as you save the script. You can use the mouse wheel or arrow keys to move in time and see the background fading in and out. You can also press space to play the song.
-8. Click the puzzle piece in the bottom right to write the .osb file.
-9. Your storyboard is now working in osu!
+9. The result will be visible in the editor as soon as you save the script. You can use the mouse wheel or arrow keys to move in time and see the background fading in and out. You can also press space to play the song.
+10. Click the puzzle piece in the bottom right to write the .osb file.
+11. Your storyboard is now working in osu!
