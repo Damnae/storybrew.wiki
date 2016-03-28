@@ -92,12 +92,29 @@ Command times inside the loop are relative to the `startTime` of the loop.
 
     LoopCommand StartLoopGroup(startTime, loopCount)
 
+Example:
+
+    sprite.StartLoopGroup(0, 10);
+    sprite.Fade(0, 500, 1, 0);
+    sprite.Fade(500, 1000, 0, 1);
+    sprite.EndGroup();
+
+[Loop (L) Command on osu!'s wiki](https://osu.ppy.sh/wiki/Storyboard_Loops#Loop_.28L.29_Command)
+
 ## Triggers
 
 Commands declared until `EndGroup()` is called will be active on the sprite when the `triggerName` event happens.
 Command times inside the loop are relative to the time at which the trigger is triggered.
 
     TriggerCommand StartTriggerGroup(triggerName, startTime, endTime, group)
+
+Example:
+
+    sprite.StartTriggerGroup("HitSoundFinish", 0, 10000);
+    sprite.Fade(0, 500, 1, 0);
+    sprite.EndGroup();
+
+[Trigger (T) Command on osu!'s wiki](https://osu.ppy.sh/wiki/Storyboard_Loops#Trigger_.28T.29_Command)
 
 # Querying Sprite State
 
