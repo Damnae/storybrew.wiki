@@ -71,7 +71,16 @@ Change the opacity of a sprite over time. 1 is fully visible and 0 is not visibl
     Color(time, color)
     Color(time, red, green, blue)
 
-**HSB coloring**: `hue` is an angle from 0 to 360°, `saturation` from 0.0 to 1.0 and `brightness` from 0.0 to 1.0. This is a much more convenient color space to pick colors, see https://en.wikipedia.org/wiki/HSL_and_HSV.
+**HSB coloring**: A much more convenient color space to pick colors, see https://en.wikipedia.org/wiki/HSL_and_HSV.
+  * `hue` an angle from 0 to 360°.
+    * Red is around 0/360°.
+    * Yellow is around 60°.
+    * Green is around 120°.
+    * Cyan is around 180°.
+    * Blue is around 240°.
+    * Pink is around 300°.
+  * `saturation` from 0.0 to 1.0. Goes from grey at 0 to the fully saturated color at 1.
+  * `brightness` from 0.0 to 1.0. Goes from black at 0 to the fully visible color at 1.
 
     ColorHsb(easing, startTime, endTime, startHue, startSaturation, startBrightness, endHue, endSaturation, endBrightness)
     ColorHsb(startTime, endTime, startHue, startSaturation, startBrightness, endHue, endSaturation, endBrightness)
