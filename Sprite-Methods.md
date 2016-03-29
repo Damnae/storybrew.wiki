@@ -82,9 +82,11 @@ Change the opacity of a sprite over time. 1 is fully visible and 0 is not visibl
   * `saturation` from 0.0 to 1.0. Goes from grey at 0 to the fully saturated color at 1.
   * `brightness` from 0.0 to 1.0. Goes from black at 0 to the fully visible color at 1.
 
+```
     ColorHsb(easing, startTime, endTime, startHue, startSaturation, startBrightness, endHue, endSaturation, endBrightness)
     ColorHsb(startTime, endTime, startHue, startSaturation, startBrightness, endHue, endSaturation, endBrightness)
     ColorHsb(time, hue, saturation, brightness)
+```
 
 ## Parameters
 
