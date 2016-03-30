@@ -2,7 +2,7 @@
 
 **Welcome to the storybrew wiki!**
 
-storybrew is a storyboard editor for osu!. It is intended for creating storyboards by using the C# language, and lets you see your changes as soon as you save code or sprite textures. Despite being about to make storyboards from code, it does not contain a code editor, as a custom code editor wouldn't be as good as existing ones like Visual Studio.
+storybrew is a osu! storyboard editor for people that don't want to form an intimate relationship with the Ctrl-L shortcut: It lets you see changes to code or sprite textures as soon as you save them. 
 
 * **[[Getting Started]]**
 * [[Sprite Methods]]
