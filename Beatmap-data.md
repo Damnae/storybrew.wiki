@@ -31,3 +31,5 @@ The `ControlPoints` property and the `GetControlPointAt(time)` are the same, but
 ## Misc
 
 The `Bookmarks` property will list the times of all bookmarks.
+
+A list of all beatmap properties available can be found while you type `Beatmap.` in your script.
