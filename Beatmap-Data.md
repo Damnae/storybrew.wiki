@@ -28,7 +28,7 @@ All timing points (red lines only) can be retrieved through the `Beatmap`'s `Tim
 
 The `ControlPoints` property and the `GetControlPointAt(time)` are the same, but return both red and green lines.
 
-## Misc
+## Other Properties
 
 The `Bookmarks` property will list the times of all bookmarks.
 
