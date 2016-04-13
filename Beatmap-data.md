@@ -1,6 +1,6 @@
 Information about beatmaps can be retrieved by scripts through the `Beatmap` property.
 
-The beatmap used by scripts has its name displayed in the timeline, you can switch to another beatmap by right clicking the timeline.
+The beatmap used by scripts has its name displayed in the timeline, you can switch to another beatmap by right clicking the timeline. ![](http://puu.sh/ogZIi/c92ded71fa.png)
 
 ## HitObjects
 You can retrieve information common to all types of objects through the `Beatmap`'s `HitObjects` property.
