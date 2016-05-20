@@ -2,3 +2,4 @@
   * **[[Getting Started]]**
   * [[Sprite Methods]]
   * [[Beatmap Data]]
+  * [[Audio Data]]
