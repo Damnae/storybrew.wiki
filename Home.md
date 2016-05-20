@@ -10,3 +10,4 @@ storybrew is an osu! storyboard editor for people that don't want to form an int
 * [[Sprite Methods]]
 * [[Beatmap Data]]
 * [[Audio Data]]
+* [[Effect Configuration]]
