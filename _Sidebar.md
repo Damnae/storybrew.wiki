@@ -3,3 +3,4 @@
   * [[Sprite Methods]]
   * [[Beatmap Data]]
   * [[Audio Data]]
+  * [[Effect Configuration]]
