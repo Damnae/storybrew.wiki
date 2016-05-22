@@ -4,12 +4,16 @@ Before sprites can be created, a layer must be retrieved with the `GetLayer(name
 
 Sprites can be created from that layer with the following method:
 
-    CreateSprite(path, layer, origin, initialPosition);
+    CreateSprite(path, origin, initialPosition);
 
 Example:
 
     var layer = GetLayer("Main");
     var sprite = layer.CreateSprite("bg.jpg");
+
+You can also create animated sprites like this:
+
+    CreateAnimation(path, frameCount, frameDelay, loopType, origin, initialPosition);
 
 # Modifying Sprites
 
