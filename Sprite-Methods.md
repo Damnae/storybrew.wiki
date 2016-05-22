@@ -2,7 +2,7 @@
 
 Before sprites can be created, a layer must be retrieved with the `GetLayer(name)` method. Layers are used to organize sprites of an effect, making groups of sprites reorderable in the editor.
 
-Sprites and animated sprites can be created from that layer with the following methods (origin and initialPosition are optional):
+Sprites and animated sprites can be created from that layer with the following methods (`origin` and `initialPosition` are optional):
 
     CreateSprite(path, origin, initialPosition);
     CreateAnimation(path, frameCount, frameDelay, loopType, origin, initialPosition);
