@@ -2,18 +2,15 @@
 
 Before sprites can be created, a layer must be retrieved with the `GetLayer(name)` method. Layers are used to organize sprites of an effect, making groups of sprites reorderable in the editor.
 
-Sprites can be created from that layer with the following method:
+Sprites and animated sprites can be created from that layer with the following methods (origin and initialPosition are optional):
 
     CreateSprite(path, origin, initialPosition);
+    CreateAnimation(path, frameCount, frameDelay, loopType, origin, initialPosition);
 
-Example:
+Example :
 
     var layer = GetLayer("Main");
     var sprite = layer.CreateSprite("bg.jpg");
-
-You can also create animated sprites like this:
-
-    CreateAnimation(path, frameCount, frameDelay, loopType, origin, initialPosition);
 
 # Modifying Sprites
 
