@@ -11,7 +11,7 @@
 
     ```
     var layer = GetLayer("Main");
-    var bg = layer.CreateSprite("bg.jpg", OsbLayer.Background, OsbOrigin.Centre);
+    var bg = layer.CreateSprite("bg.jpg", OsbOrigin.Centre);
     bg.Scale(0, 480.0 / 768);
     bg.Fade(0, 2000, 0, 1);
     bg.Fade(8000, 10000, 1, 0);
