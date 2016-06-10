@@ -1,4 +1,4 @@
-![](http://puu.sh/nZeOB/cc4f4ab01a.png)
+![](http://puu.sh/po6Tt/00d807e1ae.png)
 
 **Welcome to the storybrew wiki!**
 
