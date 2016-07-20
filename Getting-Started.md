@@ -1,6 +1,8 @@
 1. Download the [latest version](https://github.com/Damnae/storybrew/releases/latest).
 2. Install [Visual Studio Code](https://code.visualstudio.com/).
     
+    Make sure to either check the "Add to PATH" option, or to install it in its default location so storybrew can find it.
+
     You can use other versions of Visual Studio, but they are much heavier to install. Any text editor can be used to edit scripts, but you'd be missing IntelliSense (word completion, parameter hints, etc.). Visual Studio Code is also better integrated for script creation/editing.
 3. Launch `Storybrew Editor.exe` and click on `New project`.
 4. Specify the mapset folder and optionally a path to save the project file (by default it will be saved inside the mapset folder).
