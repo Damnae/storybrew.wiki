@@ -14,7 +14,7 @@ Where `path` points to a `.srt` file in your project's folder (not mapset!). Thi
 
     foreach (var line in subtitles.Lines)
 
-Each line has `Text`, `StartTime and `EndTime` properties.
+Each line has `Text`, `StartTime` and `EndTime` properties.
 
 # Generating text sprites
 
