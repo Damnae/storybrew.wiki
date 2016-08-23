@@ -35,7 +35,7 @@ And by using the previously loaded subtitles, you can display your lyrics :
     foreach (var line in subtitles.Lines)
     {
         var texture = font.GetTexture(line.Text);
-        var sprite = layer.CreateSprite(texture.Path, OsbOrigin.Centre, new Vector2(320, SubtitleY));
+        var sprite = layer.CreateSprite(texture.Path, OsbOrigin.Centre, new Vector2(320, 400));
         sprite.Fade(line.StartTime - 200, line.StartTime, 0, 1);
         sprite.Fade(line.EndTime - 200, line.EndTime, 1, 0);
     }
