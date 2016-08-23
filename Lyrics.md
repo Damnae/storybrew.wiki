@@ -1,6 +1,6 @@
 ![](https://puu.sh/qLOjx/7439f1e679.png)
 
-storybrew can help with making a lyrics storyboard by loading subtitle files and automatically generating text sprites. You can find an example of this in [scripts/Lyrics.cs](https://github.com/Damnae/storybrew/blob/master/scripts/Lyrics.cs)
+storybrew can help with making a lyrics storyboard by loading subtitle files and automatically generating text sprites. You can find an example of this in [scripts/Lyrics.cs](https://github.com/Damnae/storybrew/blob/master/scripts/Lyrics.cs).
 
 # Loading subtitles
 
