@@ -4,3 +4,4 @@
   * [[Beatmap Data]]
   * [[Audio Data]]
   * [[Effect Configuration]]
+  * [[Lyrics]]
