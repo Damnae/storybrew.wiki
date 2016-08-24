@@ -16,7 +16,7 @@ Each line has `Text`, `StartTime` and `EndTime` properties.
 
 # Generating text sprites
 
-First, you need to declare a font:
+First, you need to declare a font. `spritesPath` is the place where generated sprites will be saved, for example you can use `"sb/font"`:
 
     var font = LoadFont(spritesPath, new FontDescription() {
         FontPath = "Verdana",
