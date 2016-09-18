@@ -22,6 +22,8 @@ Here's an example of how to retrieve information that only certain type of objec
         // etc.
     }
 
+You can find an example of using this to highlight hitobjects in [scripts/HitObjectHighlight.cs](https://github.com/Damnae/storybrew/blob/master/scripts/HitObjectHighlight.cs).
+
 ## Timing and Control Points
 
 All timing points (red lines only) can be retrieved through the `Beatmap`'s `TimingPoints` property. You can also use `GetTimingPointAt(time)` to retrieve the timing point used at a certain time.
