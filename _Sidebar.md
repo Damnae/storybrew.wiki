@@ -3,5 +3,6 @@
   * [[Sprite Methods]]
   * [[Beatmap Data]]
   * [[Audio Data]]
+  * [[Utility Methods]]
   * [[Effect Configuration]]
   * [[Lyrics]]
