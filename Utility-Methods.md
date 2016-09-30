@@ -36,7 +36,10 @@ The script will refresh automatically if a file opened this way is modified.
 
 Contrarily to bitmaps, you are responsible for disposing them. Here's an example:
     
-    using (var file = OpenProjectFile("file.txt"))
+    using (var stream = OpenProjectFile("file.txt"))
+    using (var reader = new StreamReader(stream, System.Text.Encoding.UTF8))
     {
+        var contents = reader.ReadToEnd();
+        
         ...
     }
