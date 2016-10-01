@@ -5,6 +5,8 @@ Saves a message to a dialog of the effect. Logs are typically used to keep bette
 
 You can find the content of the log by clicking the leaf icon next to the script's name in the effect list (It will be replaced by a bug icon if the script failed to execute).
 
+![](https://puu.sh/rugSm/b06d125370.png)
+
 ## Assert
 An assertion is a statement that expects a condition – if the condition is false, then the effect will fail execution and throw an exception at the offending line. You can also add a custom message to provide more details for the failure.
 
