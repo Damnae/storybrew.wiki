@@ -10,7 +10,7 @@ Sprites and animated sprites can be created from that layer with the following m
 Example :
 
     var layer = GetLayer("Main");
-    var sprite = layer.CreateSprite("bg.jpg");
+    var sprite = layer.CreateSprite("bg.jpg", OsbOrigin.Centre);
 
 # Modifying Sprites
 
