@@ -5,7 +5,7 @@
 
     You can use other versions of Visual Studio, but they are much heavier to install. Any text editor can be used to edit scripts, but you'd be missing IntelliSense (word completion, parameter hints, etc.). Visual Studio Code is also better integrated for script creation/editing.
 3. Launch `Storybrew Editor.exe` and click on `New project`.
-4. Specify the mapset folder and optionally a path to save the project file (by default it will be saved inside the mapset folder).
+4. Choose a name for the project and select the mapset by picking any .osu file inside it.
 5. Storyboards are made of multiple effects; to create a new effect, click on the `Effects` tab on the bottom right, then `New script`.
 6. Pick a name for the script, then click Ok. The script will open in Visual Studio Code where you can edit it.
 7. The first time you open a script in Visual Studio Code, it will ask you to install the C# extension (If it doesn't, press Ctrl-P and type `ext install csharp`). After restarting, your code should be syntax colored (= not completely white).
