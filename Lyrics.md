@@ -37,3 +37,10 @@ And by using the previously loaded subtitles, you can display your lyrics :
         sprite.Fade(line.StartTime - 200, line.StartTime, 0, 1);
         sprite.Fade(line.EndTime - 200, line.EndTime, 1, 0);
     }
+
+## Font specifications
+When you declare a new font, you can specify a FontDescription to help format your text sprite. Parameters with a default value are optional.
+* `FontPath` The font's name, where Storybrew will look inside the computer's installed fonts. _Required._
+* `FontSize` The font point size. _Default value 76._
+* `Color` The font's color, which accepts a `Color4` object. _Default value is black_.
+* `Padding` Blank pixel space surrounding the rendered text sprite, as `Vector2`. Helpful for aligning a text sprite against a boxed background. _Default value is Zero._
