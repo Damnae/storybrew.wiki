@@ -6,11 +6,4 @@ storybrew is an osu! storyboard editor for people that don't want to form an int
 
 [You can download the latest version here](https://github.com/Damnae/storybrew/releases/latest).
 
-* **[[Getting Started]]**
-* [[Sprite Methods]]
-* [[Audio Samples]]
-* [[Beatmap Data]]
-* [[Audio Data]]
-* [[Utility Methods]]
-* [[Effect Configuration]]
-* [[Lyrics]]
+The navigation on the right should give you an idea how to use the editor. Make sure to also check Starrodkirby86's awesome tutorials on [osb.moe](https://osb.moe/learn/docs/storyboarding/storybrew/getting_started)!
