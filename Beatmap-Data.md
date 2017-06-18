@@ -32,7 +32,7 @@ The `ControlPoints` property and the `GetControlPointAt(time)` are the same, but
 
 ## GetBeatmap
 
-GetBeatmap(String difficultyName) allows you to retrieve the Beatmap-object of a specific difficulty within the project's mapset. Using this will guarantee you are working in a certain Beatmap-object, independent of the one currently selected within the editor. For example:
+`GetBeatmap(String difficultyName)` allows you to retrieve the Beatmap-object of a specific difficulty within the project's mapset. Using this will guarantee you are working in a certain Beatmap-object, independent of the one currently selected within the editor. For example:
 
     var dummyMap = GetBeatmap("dummy");
     var dummyBeatLength = dummyMap.GetTimingPointAt(0).BeatDuration;
