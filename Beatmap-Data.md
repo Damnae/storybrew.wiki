@@ -34,7 +34,7 @@ The `ControlPoints` property and the `GetControlPointAt(time)` are the same, but
 
 `GetBeatmap(DifficultyName)` allows you to retrieve information from a specific beatmap within the current mapset.
 
-Setting the `GetBeatmap(DifficultyName)` function to a variable will allow that variable to act exactly like the `Beatmap` function except it will retrieve information from `DifficultyName` regardless of the current beatmap selected in Storybrew. For example:
+Setting the `GetBeatmap(DifficultyName)` function to a variable will allow that variable to act exactly like the `Beatmap` object except it will retrieve information from `DifficultyName` regardless of the current beatmap selected in Storybrew. For example:
 
     var dummyMap = GetBeatmap("dummy");
     var dummyBeatLength = dummyMap.GetTimingPointAt(0).BeatDuration;
