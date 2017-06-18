@@ -30,6 +30,15 @@ All timing points (red lines only) can be retrieved through the `Beatmap`'s `Tim
 
 The `ControlPoints` property and the `GetControlPointAt(time)` are the same, but return both red and green lines.
 
+## GetBeatmap
+
+`GetBeatmap(DifficultyName)` allows you to retrieve information from a specific beatmap within the current mapset.
+
+Setting the `GetBeatmap(DifficultyName)` function to a variable will allow that variable to act exactly like the `Beatmap` function except it will retrieve information from `DifficultyName` regardless of the current beatmap selected in Storybrew. For example:
+
+    var dummyMap = GetBeatmap("dummy");
+    var dummyBeatLength = dummyMap.GetTimingPointAt(0).BeatDuration;
+
 ## Other Properties
 
 The `Bookmarks` property will list the times of all bookmarks.
