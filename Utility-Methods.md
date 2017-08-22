@@ -14,7 +14,7 @@ An assertion is a statement that expects a condition – if the condition is fal
     Assert(bool condition, string message)
 
 ## Random
-Generates a random number. Variations such as minimum, maximum, or generating double values are also possible. To generate different sets of random numbers, change the random seed configurable for the effect.
+Generates a random number from ``minValue`` to ``maxValue`` exclusive. Variations such as minimum, maximum, or generating double values are also possible. If only the maximum is specified, then the minimum will automatically be ``0``. To generate different sets of random numbers, change the random seed configurable for the effect.
 
     Random(int minValue, int maxValue)
     Random(int maxValue)
