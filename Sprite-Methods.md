@@ -134,7 +134,7 @@ Instead of using numbers for easings, an enumeration contains named values:
 
     sprite.Fade(OsbEasing.In, 0, 500, 1, 0); // instead of 2
 
-Visual Studio Code's IntelliSense will show a complete list of easing values when typing `OsbEasing.`. This list can also be found in [EasingFunctions.cs](https://github.com/Damnae/storybrew/blob/master/common/Animations/EasingFunctions.cs).
+Visual Studio Code's IntelliSense will show a complete list of easing values when typing `OsbEasing.`. This list can also be found in [OsbSprite.cs](https://github.com/Damnae/storybrew/blob/master/common/Storyboarding/OsbSprite.cs#L319). They can also be previewed in [osb.moe's Easing page](https://osb.moe/learn/docs/storyboarding/scripting/easing/).
 
 # Querying Sprite State
 
