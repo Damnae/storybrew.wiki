@@ -15,4 +15,4 @@ Public fields of a script can be made configurable by adding the `[Configurable]
         [Configurable]
         public int StartTime = 0;
 
-The following types are supported: `string`, `int`, `float`, `double`, `bool`, `enum`, `Vector2` and `Color4`.
+The following types are supported: `string`, `int`, `float`, `double`, `bool`, `enum`, `Vector2`, `Vector3` and `Color4`.
