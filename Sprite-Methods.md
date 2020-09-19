@@ -111,7 +111,7 @@ Example:
     sprite.Fade(500, 1000, 0, 1);
     sprite.EndGroup();
 
-[Loop (L) Command on osu!'s wiki](https://osu.ppy.sh/wiki/Storyboard_Loops#Loop_.28L.29_Command)
+[Loop (L) Command on osu!'s wiki](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Compound_Commands#loop-(l)-command)
 
 ## Triggers
 
@@ -126,7 +126,7 @@ Example:
     sprite.Fade(0, 500, 1, 0);
     sprite.EndGroup();
 
-[Trigger (T) Command on osu!'s wiki](https://osu.ppy.sh/wiki/Storyboard_Loops#Trigger_.28T.29_Command)
+[Trigger (T) Command on osu!'s wiki](https://osu.ppy.sh/help/wiki/Storyboard_Scripting/Compound_Commands#trigger-(t)-command)
 
 # Easings
 
@@ -134,7 +134,7 @@ Instead of using numbers for easings, an enumeration contains named values:
 
     sprite.Fade(OsbEasing.In, 0, 500, 1, 0); // instead of 2
 
-Visual Studio Code's IntelliSense will show a complete list of easing values when typing `OsbEasing.`. This list can also be found in [OsbSprite.cs](https://github.com/Damnae/storybrew/blob/master/common/Storyboarding/OsbSprite.cs#L319). They can also be previewed in [osb.moe's Easing page](https://osb.moe/learn/docs/storyboarding/scripting/easing/).
+Visual Studio Code's IntelliSense will show a complete list of easing values when typing `OsbEasing.`. This list can also be found in [OsbSprite.cs](https://github.com/Damnae/storybrew/blob/master/common/Storyboarding/OsbSprite.cs#L402). They can also be previewed in [osb.moe's Easing page](https://osb.moe/learn/docs/storyboarding/scripting/easing/).
 
 # Querying Sprite State
 
