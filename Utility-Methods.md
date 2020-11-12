@@ -18,6 +18,8 @@ Generates a random number from ``minValue`` to ``maxValue`` exclusive. Variation
 
     Random(int minValue, int maxValue)
     Random(int maxValue)
+    Random(float minValue, float maxValue)
+    Random(float maxValue)
     Random(double minValue, double maxValue)
     Random(double maxValue)
 
