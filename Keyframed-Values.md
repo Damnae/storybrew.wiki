@@ -30,6 +30,10 @@ The constructor to create keyframed values looks like this:
 
 The `interpolate` parameter tells the `KeyframedValue` how to interpolate values between keyframes. It can be left to `null` if you aren't going to call the `ValueAt(double time)` method.
 
+Interpolating functions can be found in `StorybrewCommon.Animations.InterpolatingFunctions`:
+
+    var opacity = new KeyframedValue<float>(InterpolatingFunctions.Float);
+
 # Simplifying Keyframes
 
 Keyframes are mainly used to simplify large amount of commands. You can see an example of that in the spectrum scripts, [Spectrum](https://github.com/Damnae/storybrew/blob/master/scripts/Spectrum.cs) and [RadialSpectrum](https://github.com/Damnae/storybrew/blob/master/scripts/RadialSpectrum.cs).
