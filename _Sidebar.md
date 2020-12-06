@@ -7,3 +7,4 @@
   * [[Utility Methods]]
   * [[Effect Configuration]]
   * [[Lyrics]]
+  * [[Keyframed Values]]
