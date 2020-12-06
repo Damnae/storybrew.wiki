@@ -51,7 +51,7 @@ The `tolerance` parameter is the distance threshold from which keyframes can be 
 
 The `v => v` part is used to convert the keyframes values to a `float` that the method works with. Since the values are already floats, there is nothing to do. The same thing usually applies to `Simplify2dKeyframes`, where the values needed are already `Vector2`. If you were simplifying colors, you'd have to convert from `Color4` to `Vector3`:
 
-    colors.Simplify3dKeyframes(tolerance, v => new Vector3(color.R, color.G, color.B));
+    colors.Simplify3dKeyframes(tolerance, v => new Vector3(v.R, v.G, v.B));
 
 # Complete Opacity Example
     
