@@ -40,7 +40,7 @@ And by using the previously loaded subtitles, you can display your lyrics :
 
 ## Font specifications
 When you declare a new font, you can specify a FontDescription to help format your text sprite. Parameters with a default value are optional.
-* `FontPath` The font's name, where Storybrew will look inside the computer's installed fonts. _Required._
+* `FontPath` The path to the font file, relative to your project's folder. You can also use the font name instead for fonts installed on the system, but the correct font name can be hard to guess. _Required._
 * `FontSize` The font point size. _Default value 76._
 * `Color` The font's color, which accepts a `Color4` object. _Default value is black_.
 * `Padding` Blank pixel space surrounding the rendered text sprite, as `Vector2`. Helpful for aligning a text sprite against a boxed background. _Default value is Zero._
