@@ -2,7 +2,7 @@
   * **[[Getting Started (Without Programming)]]**
   * [[Dealing with errors]]
 
-# Configuring Effect 
+# Configuring Effects
   * [[Background Effect]]
   * [[HitObjectHighlight Effect]]
   * [[ImportOsb Effect]]
