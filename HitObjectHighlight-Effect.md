@@ -1,3 +1,5 @@
+![](https://puu.sh/HWQi7/a6001711a9.png)
+
 # Minimal configuration
 
 The HitObjectHighlight effect needs a sprite to use to draw its highlight. For this you have to configure its SpritePath field.
