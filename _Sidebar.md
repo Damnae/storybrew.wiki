@@ -4,6 +4,11 @@
   * [[Background Effect]]
   * [[HitObjectHighlight Effect]]
   * [[ImportOsb Effect]]
+  * [[Lyrics Effect]]
+  * [[Particles Effect]]
+  * [[RadialSpectrum Effect]]
+  * [[Spectrum Effect]]
+  * [[Tetris Effect]]
 
 # Advanced
   * **[[Getting Started]]**
