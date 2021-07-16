@@ -1,5 +1,6 @@
 # Easy mode
   * **[[Getting Started (Without Programming)]]**
+  * [[Dealing with errors]]
   * [[Background Effect]]
 
 # Advanced
