@@ -2,7 +2,7 @@ A bug icon may appear if an effect isn't correctly configured.
 
 ![](https://puu.sh/HWN8v/2c9de66f75.png)
 
-Find details on how to configure effects by clicking on the effect's name in the same section as this page.
+Find details on how to configure effects by clicking on the effect's name in the next section.
 
 If it isn't enough, clicking on the bug icon can give an idea on how to solve the problem.
 
