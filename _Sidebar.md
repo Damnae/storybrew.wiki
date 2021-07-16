@@ -1,6 +1,8 @@
-# Easy mode
+
   * **[[Getting Started (Without Programming)]]**
   * [[Dealing with errors]]
+
+# Effect Configuration
   * [[Background Effect]]
   * [[HitObjectHighlight Effect]]
   * [[ImportOsb Effect]]
