@@ -25,5 +25,5 @@ Storyboards are made by adding effects and configure them. You already know how 
 ![](http://puu.sh/oZf6n/4f03ec1675.png)
 
 You can configure effects by clicking on the gear icon. Changing an effect's configuration will cause it to update.
-Find details on how to configure effects by clicking on the effect's name in the same section as this page.
+Find details on how to configure effects by clicking on the effect's name in the next section.
 
