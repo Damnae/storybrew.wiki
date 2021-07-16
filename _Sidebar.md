@@ -1,4 +1,7 @@
-# Table of Contents
+# Easy mode
+  * **[[Getting Started (Without Programming)]]**
+
+# Advanced
   * **[[Getting Started]]**
   * [[Sprite Methods]]
   * [[Audio Samples]]
