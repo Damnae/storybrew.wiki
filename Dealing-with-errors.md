@@ -8,7 +8,7 @@ If it isn't enough, clicking on the bug icon can give an idea on how to solve th
 
 ![](https://puu.sh/HWNfs/e627544781.png)
 
-While it can be scary looking, By looking at the top you can get an idea on how to solve it:
+While it can be scary looking, by looking at the top you can get an idea on how to solve it:
 
 ![](https://puu.sh/HWNhi/bd557b51bf.png)
 
