@@ -2,7 +2,7 @@
   * **[[Getting Started (Without Programming)]]**
   * [[Dealing with errors]]
 
-# Effect Configuration
+# Configuring Effect 
   * [[Background Effect]]
   * [[HitObjectHighlight Effect]]
   * [[ImportOsb Effect]]
@@ -12,7 +12,7 @@
   * [[Spectrum Effect]]
   * [[Tetris Effect]]
 
-# Advanced
+# Creating and Customizing Effects
   * **[[Getting Started]]**
   * [[Sprite Methods]]
   * [[Audio Samples]]
