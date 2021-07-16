@@ -6,7 +6,7 @@ Note: If you are able/intend to use programming, it is better to start from [[Ge
 
 3. Choose a name for the project and select the mapset by picking any .osu file inside it.
 
-4. Storyboards are made of multiple effects; to create a new effect, click on the `Effects` tab on the bottom right, then `Add Effect`.
+4. Storyboards are made of multiple effects; to add effects to your storyboard, click on the `Effects` tab on the bottom right, then `Add Effect`.
 
 5. Effects included with storybrew will be displayed: Pick the effect called "Background".
 
