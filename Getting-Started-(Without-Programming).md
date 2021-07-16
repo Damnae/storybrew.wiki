@@ -18,4 +18,10 @@ Note: If you are able/intend to use programming, it is better to start from [[Ge
 
 9. Your storyboard is now working in osu!
 
-You can configure effects by clicking on the Gear icon.
+## Completing your storyboard
+
+Storyboards are made by adding effects and configure them. You already know how to add effects.
+
+You can configure effects by clicking on the gear icon. Changing an effect's configuration will cause it to update.
+
+![](http://puu.sh/oZf6n/4f03ec1675.png)
