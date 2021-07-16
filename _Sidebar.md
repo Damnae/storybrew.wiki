@@ -2,6 +2,7 @@
   * **[[Getting Started (Without Programming)]]**
   * [[Dealing with errors]]
   * [[Background Effect]]
+  * [[HitObjectHighlight Effect]]
 
 # Advanced
   * **[[Getting Started]]**
