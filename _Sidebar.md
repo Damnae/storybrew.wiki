@@ -3,6 +3,7 @@
   * [[Dealing with errors]]
   * [[Background Effect]]
   * [[HitObjectHighlight Effect]]
+  * [[ImportOsb Effect]]
 
 # Advanced
   * **[[Getting Started]]**
