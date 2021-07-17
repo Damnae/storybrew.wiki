@@ -1,3 +1,5 @@
+![](https://puu.sh/HWYFL/14e6565a42.png)
+
 # Minimal configuration
 
 The Spectrum effect needs a sprite to use to draw its bars. For this you have to configure its SpritePath field.
