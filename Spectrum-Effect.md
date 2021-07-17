@@ -22,7 +22,7 @@ The width of the entire spectrum.
 
 ## BeatDivisor
 
-How often bar suze will be updated to match the song. For example, 1 will update them every beat, 2 will update them every half beat, 4 will update them every fourth of a beat, etc.
+How often bar size will be updated to match the song. For example, 1 will update them every beat, 2 will update them every half beat, 4 will update them every fourth of a beat, etc.
 
 ## BarCount
 
