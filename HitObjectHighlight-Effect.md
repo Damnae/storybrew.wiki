@@ -2,7 +2,7 @@
 
 # Minimal configuration
 
-The HitObjectHighlight effect needs a sprite to use to draw its highlight. For this you have to configure its SpritePath field.
+The HitObjectHighlight effect needs a sprite to use to draw its highlight. For this you have to configure its `SpritePath` field.
 
 # Configurable fields
 
