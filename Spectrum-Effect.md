@@ -2,7 +2,7 @@
 
 # Minimal configuration
 
-The Spectrum effect needs a sprite to use to draw its bars. For this you have to configure its SpritePath field.
+The Spectrum effect needs a sprite to use to draw its bars. For this you have to configure its `SpritePath` field.
 
 You may also want to adjust the StartTime and EndTime, as by default it will do the first 10 seconds of the song.
 
