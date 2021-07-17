@@ -14,7 +14,7 @@ The period of time during which the spectrum will be visible.
 
 ## Position
 
-Where the left size of the spectrum is.
+Where the left side of the spectrum is.
 
 ## Width
 
