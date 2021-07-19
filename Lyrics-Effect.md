@@ -42,7 +42,7 @@ The size of the glow. Larger sizes are rather slow to generate.
 
 ## GlowColor
 
-The main color of the glow.
+The color of the glow.
 
 ## AdditiveGlow
 
