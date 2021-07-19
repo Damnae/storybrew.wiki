@@ -87,7 +87,7 @@ Whether to only draw the glow, outline and shadow.
 
 ## Debug
 
-Draws a random colored background behind the generated images.
+Draws a randomly colored background behind the generated images.
 
 ## Origin
 
