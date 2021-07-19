@@ -2,7 +2,7 @@
 
 # Minimal configuration
 
-The particles effect needs a sprite to use to draw its particles. For this you have to configure its `Path` field.
+The Particles effect needs a sprite to use to draw its particles. For this you have to configure its `Path` field.
 
 # Configurable fields
 
