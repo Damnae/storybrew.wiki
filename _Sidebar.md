@@ -1,6 +1,7 @@
 
   * **[[Getting Started (Without Programming)]]**
   * [[Dealing with errors]]
+  * [[Shortcuts]]
 
 # Configuring Effects
   * [[Background Effect]]
