@@ -1,4 +1,4 @@
-Warnings appear when storybrew detects a potential performance problem, or a mistake that could break your storyboard on osu!
+Warnings appear when storybrew detects a potential performance problem, or a mistake that could break your storyboard.
 These warnings don't necessarily there is a problem, but are there to notify you of things you may want to be aware of.
 
 # Performance
