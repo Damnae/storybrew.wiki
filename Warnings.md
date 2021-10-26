@@ -23,7 +23,7 @@ Sprites are active from the time of the start of their first command to the time
 
 How many times the screen has been filled with pixels. This is what osu! calls "sb load", but this is measured much more accurately.
 
-A way to reduce this is to remove unnecessary transparency from sprites, and make sure that sprites that are masked by other sprites on top of them are faded out.
+A way to reduce this is to remove unnecessary transparency from sprites, and make sure to fade out sprites that are masked by other sprites on top of them.
 
 # Mistakes
 
