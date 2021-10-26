@@ -9,7 +9,7 @@ A lot of sprites are being rendered. Usually not a problem until it gets very hi
 
 ## 15000 Commands
 
-A lot of commands are being processed. Commands are the most expensive part of a storyboard and the best way to improve performance is usually to reduce the command count.
+A lot of commands are being processed. Commands are the most expensive part of a storyboard and the best way to improve performance is usually to reduce how many commands are processed every frame.
 
 Sprites are active from the time of the start of their first command to the time of the end of their last command. While a sprite is active, *ALL* of its commands are processed. A way to reduce this number is to split sprites with many commands into multiple sprites with less commands.
 
