@@ -1,6 +1,8 @@
 Warnings appear when storybrew detects a potential performance problem, or a mistake that could break your storyboard.
 These warnings don't necessarily there is a problem, but are there to notify you of things you may want to be aware of.
 
+The numbers used below are the thresholds at which these warnings start appearing.
+
 # Performance
 
 ## 1500 Sprites
