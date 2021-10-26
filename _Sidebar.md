@@ -23,4 +23,4 @@
   * [[Keyframed Values]]
   * [[Utility Methods]]
   * [[Lyrics]]
-  * [[Warings]]
+  * [[Warnings]]
