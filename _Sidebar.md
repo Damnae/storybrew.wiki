@@ -1,6 +1,7 @@
 
   * **[[Getting Started (Without Programming)]]**
   * [[Dealing with errors]]
+  * [[Diff. Specific Layers]]
   * [[Shortcuts]]
 
 # Configuring Effects
