@@ -8,7 +8,7 @@ Subtitles can be loaded in your script with the following method:
 
     var subtitles = LoadSubtitles(path);
 
-Where `path` points to a `.sbv`, `.srt`, `.ass` or `.ssa` file in your project's folder (not mapset!). This is a standard subtitle file that can be made with a tool like [aegisub](http://www.aegisub.org). These subtitles contain multiple lines that can be accessed this way:
+Where `path` points to a `.sbv`, `.srt`, `.ass` or `.ssa` file in your project's folder (not mapset!). This is a standard subtitle file that can be made with a tool like [aegisub](https://github.com/Aegisub/Aegisub/). These subtitles contain multiple lines that can be accessed this way:
 
     foreach (var line in subtitles.Lines)
 
