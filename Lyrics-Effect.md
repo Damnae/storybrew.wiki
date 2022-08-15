@@ -8,7 +8,7 @@ The Lyrics effect needs a subtitle file that contains the timed lyrics of the so
 
 ## SubtitlesPath
 
-Path to a `.sbv`, `.srt`, `.ass` or `.ssa` file in your project's folder. These can be made with a tool like [aegisub](http://www.aegisub.org).
+Path to a `.sbv`, `.srt`, `.ass` or `.ssa` file in your project's folder. These can be made with a tool like [aegisub](https://github.com/Aegisub/Aegisub/).
 
 ## FontName
 
