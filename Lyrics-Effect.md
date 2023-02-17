@@ -44,7 +44,7 @@ The size of the glow. Larger sizes are rather slow to generate.
 
 The color of the glow.
 
-## AdditiveGlow
+## GlowAdditive
 
 Whether the glow is additive or not.
 Additive glow will require generating twice the amount of images.
