@@ -4,7 +4,7 @@ The Background effect does not need any configuration, as long as your map has a
 
 # Configurable fields
 
-## BackgroundPath
+## SpritePath
 
 The path to an image to use as a background. Will use the map's background if this is left empty.
 
