@@ -85,10 +85,6 @@ Whether to remove extra transparency on the edge of the generated images. Should
 
 Whether to only draw the glow, outline and shadow.
 
-## Debug
-
-Draws a randomly colored background behind the generated images.
-
 ## Origin
 
 The origin of the lyrics sprites. Has no real effect unless you customize the effect's code.
