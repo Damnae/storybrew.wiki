@@ -12,7 +12,21 @@ All effects have the random seed parameter by default. This allows changing the 
 
 Public fields of a script can be made configurable by adding the `[Configurable]` attribute.
 
-        [Configurable]
-        public int StartTime = 0;
+        [Configurable] public int StartTime = 0;
 
 The following types are supported: `string`, `int`, `float`, `double`, `bool`, `enum`, `Vector2`, `Vector3` and `Color4`.
+
+# Groups and description
+
+You can also add other attributes to a configurable:
+
+`[Group]` will add a header before the configurable in the configuration interface.
+
+        [Group("Timing")]
+        [Configurable] public int StartTime = 0;        
+        [Configurable] public int EndTime = 0;
+
+`[Description]` will add a tooltip to the name of the configurable in the configuration interface.
+
+        [Description("The point in time at which the ")]
+        [Configurable] public int StartTime = 0;
