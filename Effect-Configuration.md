@@ -28,5 +28,5 @@ You can also add other attributes to a configurable:
 
 `[Description]` will add a tooltip to the name of the configurable in the configuration interface.
 
-        [Description("The point in time at which the ")]
+        [Description("The point in time at which the effect starts")]
         [Configurable] public int StartTime = 0;
