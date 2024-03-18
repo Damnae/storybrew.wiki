@@ -7,7 +7,7 @@ The numbers used below are the thresholds at which these warnings start appearin
 
 ## 1500 Sprites
 
-A lot of sprites are being rendered. Usually not a problem until it gets very high.
+A lot of sprites are being rendered. Usually not a problem until it gets very high; as each sprite would have some commands and they are a much larger source of performance issues.
 
 ## 500 Batches
 
