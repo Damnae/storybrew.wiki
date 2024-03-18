@@ -1,5 +1,5 @@
 Warnings appear when storybrew detects a potential performance problem, or a mistake that could break your storyboard.
-These warnings don't necessarily there is a problem, but are there to notify you of things you may want to be aware of.
+These warnings don't necessarily mean there is a problem, but are there to notify you of things you may want to be aware of.
 
 The numbers used below are the thresholds at which these warnings start appearing.
 
@@ -8,6 +8,10 @@ The numbers used below are the thresholds at which these warnings start appearin
 ## 1500 Sprites
 
 A lot of sprites are being rendered. Usually not a problem until it gets very high.
+
+## 500 Batches
+
+How many times a different texture is used to draw a batch of sprites. When have a lot of sprites with different textures, try to order them so that sprites with the same texture are drawn together in row.
 
 ## 15000 Commands
 
@@ -26,6 +30,16 @@ Sprites are active from the time of the start of their first command to the time
 How many times the screen has been filled with pixels. This is what osu! calls "sb load", but this is measured much more accurately.
 
 A way to reduce this is to remove unnecessary transparency from sprites, and make sure to fade out sprites that are masked by other sprites on top of them.
+
+## 32MB Texture Mem. (Frame)
+
+All the texture memory necessary to draw the current frame. Computers with integrated graphics cards need to read textures from RAM to draw a frame, which is slower than the VRAM a discrete graphics card would have.
+
+## 256MB Texture Mem. (Total)
+
+All the texture memory necessary to draw the whole storyboard. osu! loads all the textures for the whole storyboard, and if a discrete GPU doesn't have enough memory available for it, they will be stored in RAM, and need to be swapped to VRAM when drawn, which is slow.
+
+Note that due to how Storybrew lazy-loads textures, you have to let it play through the whole song to get an accurate measure. You can use 800% speed by right clicking the audio speed button.
 
 # Mistakes
 
