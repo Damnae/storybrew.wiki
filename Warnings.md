@@ -11,7 +11,7 @@ A lot of sprites are being rendered. Usually not a problem until it gets very hi
 
 ## 500 Batches
 
-How many times a different texture is used to draw a batch of sprites. When have a lot of sprites with different textures, try to order them so that sprites with the same texture are drawn together in row.
+How many times a different texture is used to draw a batch of sprites. When you have a lot of sprites with different textures, try to order them so that sprites with the same texture are drawn together in row.
 
 ## 15000 Commands
 
@@ -33,7 +33,7 @@ A way to reduce this is to remove unnecessary transparency from sprites, and mak
 
 ## 32MB Texture Mem. (Frame)
 
-All the texture memory necessary to draw the current frame. Computers with integrated graphics cards need to read textures from RAM to draw a frame, which is slower than the VRAM a discrete graphics card would have.
+All the texture memory necessary to draw the current frame. Integrated GPUs need to read textures from RAM to draw a frame, which is slower than the VRAM a discrete GPU would have.
 
 ## 256MB Texture Mem. (Total)
 
