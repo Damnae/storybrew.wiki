@@ -2,6 +2,8 @@ Note: If you are able/intend to use programming, it is better to start from [[Ge
 
 1. Download the [latest version](https://github.com/Damnae/storybrew/releases/latest).
 
+2. Install [.NET SDK 8.0.8 x86](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (or more recent).
+
 2. Launch `Storybrew Editor.exe` and click on `New project`.
 
 3. Choose a name for the project and select the mapset by picking any .osu file inside it.
