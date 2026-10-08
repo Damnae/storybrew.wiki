@@ -7,7 +7,7 @@
 
     _Once you have Visual Studio Code installed, you should download some extensions for C# programming to be able to see what functions, methods, and variables you have access to. You should install [C# alongside the C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp), an extension made by Microsoft to aid in C# development. Another popular extension is [C# Snippets](https://marketplace.visualstudio.com/items?itemName=jorgeserrano.vscode-csharp-snippets) which can generate common boilerplate code, however this is not necessary for your Storybrew experience._
 
-3. Install [.NET SDK 8.0.8 x86](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (or more recent). ⚠️Do not get the x64 version⚠️
+3. Install [.NET SDK 8.0.8 x64](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (or more recent). ⚠️Do not get the x86 version⚠️
 4. Launch `Storybrew Editor.exe` and click on `New project`.
 5. Choose a name for the project and select the mapset by picking any .osu file inside it.
 6. Storyboards are made of multiple effects; to create a new effect, click on the `Effects` tab on the bottom right, then `New script`.
